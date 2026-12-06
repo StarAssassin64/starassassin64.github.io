@@ -18,19 +18,20 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: StarAssassin64's Website
-tagline: The official homepage of StarAsassin64
+title: Star's Home Tech Help
+tagline: Home Tech Help provided by Star Probasco
 email: star@starassassin64.com
 description: >- # this means to ignore newlines until "baseurl:"
-  This is the best website I can build. Totally not following
-  a guide on how to do this 0_0
+  Welcome to Star's Home Tech Help, where I can help you with some of your tech issues you are facing at home.
+  From Electronic Repairs to Computer Troubleshooting, I have you covered with what you need. Please email me at starhth@starassassin64.com
+  if you have any questions or concerns. I will reach out as soon as possible
 baseurl: "" # the subpath of your site, e.g. /blog
-domain: starassassin64.com
-url: https://starassassin64.com # the base hostname & protocol for your site, e.g. http://example.com
+domain: hometech.starassassin64.com
+url: https://hometech.starassassin64.com # the base hostname & protocol for your site, e.g. http://example.com
 github_username: StarAssassin64
 
 # Build settings
-remote_theme: pages-themes/midnight@v0.2.0
+remote_theme: pages-themes/hacker@v0.2.0
 plugins:
   - jekyll-remote-theme
 
