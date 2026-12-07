@@ -7,7 +7,7 @@ Here are my available payment options:
 - CashApp
 - Venmo
 - PayPal
-- Card
+- ~~Card~~ (Not available at the moment)
 - Cash
     - Cash transactions limited to $50
 
