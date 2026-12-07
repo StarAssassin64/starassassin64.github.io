@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Pricing
-permalink: /pricing
 ---
 # Pricing Guide
 

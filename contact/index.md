@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Contact Info
-permalink: /contact
 ---
 # Contact Star's Home Tech Help
 

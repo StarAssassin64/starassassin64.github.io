@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Payment Options
-permalink: /paybill
 ---
 # Available Payment Options:
 Here are my available payment options:

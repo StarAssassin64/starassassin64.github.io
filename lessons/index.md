@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Available Lessons
-permalink: /lessons
 ---
 # Available Lessons
 Here are the available computer lessons:
